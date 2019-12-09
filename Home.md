@@ -1,6 +1,6 @@
-Welcome to the EA-LAB6 wiki!
-Lab 6 - Java Persistence Query Language (JPQL) Exercise JPQL.1 
-**The Setup: **
+Welcome to the EA-LAB6 wiki!<br/>
+Lab 6 - Java Persistence Query Language (JPQL) Exercise JPQL.1 <br/>
+**The Setup: **<br/>
 In this exercise, you will write several JPQL queries against a given data set. Start this exercise by downloading the provided Lab6-JPQL project from Sakai, and adding the Hibernate, MySQL and log4j dependencies to it. 
 The Application: The provided application uses the following flight scheduling problem domain.
 ![](https://github.com/Davaabayar/EA-LAB6/blob/master/task1.png)
